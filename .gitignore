@@ -1,0 +1,14 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build and dependency directories
+node_modules/
+bin/
+obj/
+dist/
+*.log
+
+# Environment variables and secrets
+.env
+*.local
