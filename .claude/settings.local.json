@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python -c \"import ast; ast.parse\\(open\\('spotify_language_playlists.py'\\).read\\(\\)\\)\")"
+      "Bash(python -c \"import ast; ast.parse\\(open\\('spotify_language_playlists.py'\\).read\\(\\)\\)\")",
+      "WebSearch"
     ]
   }
 }

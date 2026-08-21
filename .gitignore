@@ -12,3 +12,5 @@ dist/
 # Environment variables and secrets
 .env
 *.local
+
+.spotify-token-cache
